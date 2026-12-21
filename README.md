@@ -2,6 +2,9 @@
 
 ### AI/ML Engineer | Generative AI | Data Science
 
+[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-8B1E47?style=for-the-badge)](https://aishuvs06.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aishwarya-shastry-viswanth-970b0721b/)
+
 I'm an M.S. Data Science graduate from Drexel University
 with a passion for building intelligent, reliable, and
 practical AI systems.
@@ -52,8 +55,10 @@ Agentic AI, NLP, Hallucination Detection, Model Evaluation
 | HalluLens | RoBERTa fine-tuning and LLM hallucination evaluation |
 | [Prompt Wizard](https://github.com/connor-mcallister/prompt-wizard) | BERT-powered Chrome extension for prompt optimization |
 | AI Tools Recommender | Hybrid recommendation system with a FAISS-powered RAG chatbot |
-| [EEG-P300 BCI](https://github.com/aishuvs06/BCI--P300) | Real-time EEG classification for assistive communication |
+| [EEG-P300 BCI](https://github.com/aishuvs06/eeg-p300-bci-classification) | Real-time EEG classification for assistive communication |
 | LLM Assistive Communication | LoRA fine-tuning for next-word and sentence prediction |
+
+👉 **[See project details on my portfolio](https://aishuvs06.github.io/)**
 
 ## 📄 Research Publication
 
@@ -61,6 +66,8 @@ Agentic AI, NLP, Hallucination Detection, Model Evaluation
 
 ## 🤝 Let's Connect
 
+- 🌐 Portfolio: [aishuvs06.github.io](https://aishuvs06.github.io/)
+- 💼 LinkedIn: [Aishwarya Shastry Viswanath](https://www.linkedin.com/in/aishwarya-shastry-viswanth-970b0721b/)
 - 📧 Email: aishwaryashastryv@gmail.com
 - 📍 Philadelphia, PA, USA
 
